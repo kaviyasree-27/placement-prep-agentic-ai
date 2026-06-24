@@ -1,0 +1,13 @@
+{
+  "Arrays": [],
+  "Strings": [],
+  "Recursion": ["Arrays"],
+  "Linked List": ["Arrays"],
+  "Trees": ["Recursion"],
+  "DP": ["Recursion"],
+  "Graphs": ["Trees", "DP"],
+  "SQL Joins": ["SQL Basics"],
+  "Normalization": ["SQL Joins"],
+  "Deadlock": ["Process"],
+  "TCP": ["OSI Model"]
+}
